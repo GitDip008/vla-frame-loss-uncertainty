@@ -1,0 +1,9 @@
+# torch: install the CUDA 12.6 build first (GTX 10xx / Pascal still supported there):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+numpy
+pandas
+pyarrow
+huggingface_hub
+gymnasium
+gym-pusht
+matplotlib
