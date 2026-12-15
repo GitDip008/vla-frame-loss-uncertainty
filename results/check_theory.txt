@@ -1,0 +1,65 @@
+d=0.2  l=2   loss fraction     sim=   0.200 theory=   0.200 ok
+d=0.2  l=2   burst length      sim=   2.000 theory=   2.000 ok
+d=0.2  l=2   E[A]              sim=   0.400 theory=   0.400 ok
+d=0.2  l=2   P(A>=5)           sim=   0.012 theory=   0.013 ok
+d=0.2  l=2   E[A^2]            sim=   1.202 theory=   1.200 ok
+d=0.2  l=2   chunk age         sim=   3.899 theory=   3.900 ok
+d=0.2  l=2   P(outlast 8)      sim=   0.004 theory=   0.004 ok
+d=0.2  l=2   overrun 8         sim=   0.004 theory=   0.004 ok
+d=0.2  l=2   P(outlast 16)     sim=   0.000 theory=   0.000 ok
+d=0.2  l=2   overrun 16        sim=   0.000 theory=   0.000 ok
+d=0.2  l=2   sampler E[A_t]    sim=   0.401 theory=   0.400 ok
+d=0.2  l=2   sampler E[A_t-1]  sim=   0.400 theory=   0.400 ok
+d=0.2  l=2   sampler both 0    sim=   0.700 theory=   0.700 ok
+d=0.2  l=10  loss fraction     sim=   0.199 theory=   0.200 ok
+d=0.2  l=10  burst length      sim=  10.006 theory=  10.000 ok
+d=0.2  l=10  E[A]              sim=   1.995 theory=   2.000 ok
+d=0.2  l=10  P(A>=5)           sim=   0.130 theory=   0.131 ok
+d=0.2  l=10  E[A^2]            sim=  38.312 theory=  38.000 ok
+d=0.2  l=10  chunk age         sim=   5.494 theory=   5.500 ok
+d=0.2  l=10  P(outlast 8)      sim=   0.430 theory=   0.430 ok
+d=0.2  l=10  overrun 8         sim=   3.914 theory=   3.874 ok
+d=0.2  l=10  P(outlast 16)     sim=   0.187 theory=   0.185 ok
+d=0.2  l=10  overrun 16        sim=   1.704 theory=   1.668 ok
+d=0.2  l=10  sampler E[A_t]    sim=   2.002 theory=   1.995 ok
+d=0.2  l=10  sampler E[A_t-1]  sim=   2.001 theory=   1.995 ok
+d=0.2  l=10  sampler both 0    sim=   0.780 theory=   0.781 ok
+d=0.4  l=5   loss fraction     sim=   0.401 theory=   0.400 ok
+d=0.4  l=5   burst length      sim=   4.993 theory=   5.000 ok
+d=0.4  l=5   E[A]              sim=   2.013 theory=   2.000 ok
+d=0.4  l=5   P(A>=5)           sim=   0.164 theory=   0.164 ok
+d=0.4  l=5   E[A^2]            sim=  18.318 theory=  18.000 ok
+d=0.4  l=5   chunk age         sim=   5.513 theory=   5.500 ok
+d=0.4  l=5   P(outlast 8)      sim=   0.169 theory=   0.168 ok
+d=0.4  l=5   overrun 8         sim=   0.689 theory=   0.671 ok
+d=0.4  l=5   P(outlast 16)     sim=   0.029 theory=   0.028 ok
+d=0.4  l=5   overrun 16        sim=   0.119 theory=   0.113 ok
+d=0.4  l=5   sampler E[A_t]    sim=   2.002 theory=   2.013 ok
+d=0.4  l=5   sampler E[A_t-1]  sim=   2.002 theory=   2.013 ok
+d=0.4  l=5   sampler both 0    sim=   0.520 theory=   0.519 ok
+d=0.4  l=30  loss fraction     sim=   0.400 theory=   0.400 ok
+d=0.4  l=30  burst length      sim=  29.874 theory=  30.000 ok
+d=0.4  l=30  E[A]              sim=  11.977 theory=  12.000 ok
+d=0.4  l=30  P(A>=5)           sim=   0.349 theory=   0.349 ok
+d=0.4  l=30  E[A^2]            sim= 705.111 theory= 708.000 ok
+d=0.4  l=30  chunk age         sim=  15.483 theory=  15.500 ok
+d=0.4  l=30  P(outlast 8)      sim=   0.762 theory=   0.762 ok
+d=0.4  l=30  overrun 8         sim=  22.040 theory=  22.111 ok
+d=0.4  l=30  P(outlast 16)     sim=   0.581 theory=   0.581 ok
+d=0.4  l=30  overrun 16        sim=  16.793 theory=  16.859 ok
+d=0.4  l=30  sampler E[A_t]    sim=  12.021 theory=  11.977 ok
+d=0.4  l=30  sampler E[A_t-1]  sim=  12.015 theory=  11.977 ok
+d=0.4  l=30  sampler both 0    sim=   0.586 theory=   0.586 ok
+d=0.56 l=2   loss fraction     sim=   0.561 theory=   0.560 ok
+d=0.56 l=2   burst length      sim=   2.004 theory=   2.000 ok
+d=0.56 l=2   E[A]              sim=   1.124 theory=   1.120 ok
+d=0.56 l=2   P(A>=5)           sim=   0.035 theory=   0.035 ok
+d=0.56 l=2   E[A^2]            sim=   3.389 theory=   3.360 ok
+d=0.56 l=2   chunk age         sim=   4.625 theory=   4.620 ok
+d=0.56 l=2   P(outlast 8)      sim=   0.004 theory=   0.004 ok
+d=0.56 l=2   overrun 8         sim=   0.004 theory=   0.004 ok
+d=0.56 l=2   P(outlast 16)     sim=   0.000 theory=   0.000 ok
+d=0.56 l=2   overrun 16        sim=   0.000 theory=   0.000 ok
+d=0.56 l=2   sampler E[A_t]    sim=   1.119 theory=   1.124 ok
+d=0.56 l=2   sampler E[A_t-1]  sim=   1.119 theory=   1.124 ok
+d=0.56 l=2   sampler both 0    sim=   0.160 theory=   0.160 ok

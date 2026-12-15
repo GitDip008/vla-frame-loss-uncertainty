@@ -1,0 +1,23 @@
+== Paired contrasts (results/pusht_episodes.csv, 100 start states) ==
+clean vs 0.2/2               success 0.48 vs 0.57  discordant 15/24  McNemar p=0.1996  | coverage diff -0.030 [-0.076, +0.011] p=0.1892  [Holm success p=1.0000, coverage p=0.9462]
+clean vs 0.2/10              success 0.48 vs 0.52  discordant 19/23  McNemar p=0.6440  | coverage diff -0.004 [-0.044, +0.034] p=0.8411  [Holm success p=1.0000, coverage p=1.0000]
+clean vs 0.2/30              success 0.48 vs 0.46  discordant 20/18  McNemar p=0.8714  | coverage diff +0.055 [+0.010, +0.101] p=0.0165  [Holm success p=1.0000, coverage p=0.1018]
+clean vs 0.4/2               success 0.48 vs 0.44  discordant 23/19  McNemar p=0.6440  | coverage diff +0.024 [-0.017, +0.071] p=0.2800  [Holm success p=1.0000, coverage p=0.9462]
+clean vs 0.4/5               success 0.48 vs 0.45  discordant 26/23  McNemar p=0.7754  | coverage diff +0.017 [-0.035, +0.070] p=0.5395  [Holm success p=1.0000, coverage p=1.0000]
+clean vs 0.4/10              success 0.48 vs 0.39  discordant 26/17  McNemar p=0.2221  | coverage diff +0.032 [-0.016, +0.085] p=0.2208  [Holm success p=1.0000, coverage p=0.9462]
+clean vs 0.4/30              success 0.48 vs 0.35  discordant 30/17  McNemar p=0.0789  | coverage diff +0.077 [+0.018, +0.136] p=0.0145  [Holm success p=0.5526, coverage p=0.1018]
+-- primary contrast (stated in advance): long vs short bursts at 40% loss --
+40%/2 vs 40%/30              success 0.44 vs 0.35  discordant 27/18  McNemar p=0.2327  | coverage diff +0.053 [-0.004, +0.107] p=0.0654
+-- equal d*l = 2 (prediction P2) --
+40%/5 vs 20%/10              success 0.45 vs 0.52  discordant 18/25  McNemar p=0.3604  | coverage diff -0.021 [-0.066, +0.023] p=0.3779
+
+== Logistic regression on lossy episodes, CIs resample start states ==
+success ~ d + log2(l)
+   intercept +0.867  [+0.316, +1.491]  bootstrap p~0.0050  odds x2.38
+   d         -2.322  [-3.819, -0.836]  bootstrap p~0.0020  odds x0.10
+   log2l     -0.109  [-0.208, -0.022]  bootstrap p~0.0170  odds x0.90
+success ~ d + log2(l) + clean_ok
+   intercept +0.608  [+0.034, +1.230]  bootstrap p~0.0420  odds x1.84
+   d         -2.370  [-3.839, -0.932]  bootstrap p~0.0030  odds x0.09
+   log2l     -0.111  [-0.205, -0.019]  bootstrap p~0.0210  odds x0.89
+   clean_ok  +0.577  [+0.197, +0.950]  bootstrap p~0.0005  odds x1.78

@@ -1,0 +1,20 @@
+== Paired contrasts (results/smolvla_episodes.csv, 20 start states) ==
+clean vs 0.2/10              success 0.85 vs 0.75  discordant 2/0  McNemar p=0.5000  [Holm success p=1.0000]
+clean vs 0.4/2               success 0.85 vs 0.95  discordant 0/2  McNemar p=0.5000  [Holm success p=1.0000]
+clean vs 0.4/5               success 0.85 vs 0.90  discordant 1/2  McNemar p=1.0000  [Holm success p=1.0000]
+clean vs 0.4/30              success 0.85 vs 0.50  discordant 8/1  McNemar p=0.0391  [Holm success p=0.1562]
+-- primary contrast (stated in advance): long vs short bursts at 40% loss --
+40%/2 vs 40%/30              success 0.95 vs 0.50  discordant 9/0  McNemar p=0.0039
+-- equal d*l = 2 (prediction P2) --
+40%/5 vs 20%/10              success 0.90 vs 0.75  discordant 4/1  McNemar p=0.3750
+
+== Logistic regression on lossy episodes, CIs resample start states ==
+success ~ d + log2(l)
+   intercept +3.563  [+1.627, +15.582]  bootstrap p~0.0005  odds x35.26
+   d         +0.890  [-5.393, +51.028]  bootstrap p~0.6620  odds x2.44
+   log2l     -0.795  [-6.976, -0.443]  bootstrap p~0.0005  odds x0.45
+success ~ d + log2(l) + clean_ok
+   intercept +1.941  [-17.731, +13.770]  bootstrap p~0.2560  odds x6.96
+   d         +1.279  [-6.664, +61.453]  bootstrap p~0.5780  odds x3.59
+   log2l     -1.000  [-11.661, -0.676]  bootstrap p~0.0005  odds x0.37
+   clean_ok  +2.778  [+0.418, +42.083]  bootstrap p~0.0100  odds x16.09

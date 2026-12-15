@@ -1,0 +1,17 @@
+== Action error from staleness, by frame age (normalised action units) ==
+           n  err_mean  err_p90  spread_fresh  spread_stale
+bin                                                        
+0      15296    0.0025   0.0000        0.0219        0.0219
+1       1395    0.0089   0.0284        0.0224        0.0223
+2-3     1500    0.0193   0.0589        0.0211        0.0204
+4-7     1348    0.0355   0.1093        0.0216        0.0202
+8-15    1173    0.0655   0.1976        0.0210        0.0188
+16-31    863    0.1167   0.3060        0.0218        0.0179
+32+      685    0.1748   0.3948        0.0259        0.0184
+
+Through-origin fits on stale steps (n=6964): err = 0.0035*age  R2=0.203   err = 0.0221*sqrt(age)  R2=0.276
+Spearman(age, err) on stale steps: 0.485
+
+Spread, same step, stale minus fresh: -0.00166 (mean of 685 episode means, relative -7.6%), sign-flip p=0.0000
+Spearman(spread_stale, act_err) on stale steps: 0.126  (does spread track the error staleness causes?)
+wrote figures/pusht_counterfactual.png

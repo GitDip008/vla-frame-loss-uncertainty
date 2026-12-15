@@ -2,3 +2,14 @@
 checkpoints/
 __pycache__/
 *.pyc
+kaggle_output/**/*.mp4
+kaggle_output/__pycache__/
+# ponytail: keep the public repo to code, figures and small result tables
+*.zip
+*.pt
+*.mp4
+new_results/
+kaggle_output/
+research_notes/
+review/
+reports/

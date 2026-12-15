@@ -59,10 +59,10 @@ class FlowPolicy(nn.Module):
         return ((self.velocity(xt, t, o) - (a - x0)) ** 2).mean()
 
     @torch.no_grad()
-    def sample(self, obs, k=1, steps=10, generator=None):
+    def sample(self, obs, k=1, steps=10, generator=None, noise=None):
         """obs: [n_obs, obs_dim] raw. Returns k action chunks [k, H, A] in raw units."""
         o = self.norm_obs(obs).reshape(1, -1).expand(k, -1)
-        x = torch.randn(k, self.horizon * self.act_dim, device=o.device, generator=generator)
+        x = noise if noise is not None else torch.randn(k, self.horizon * self.act_dim, device=o.device, generator=generator)
         dt = 1.0 / steps
         for i in range(steps):
             t = torch.full((k, 1), i * dt, device=o.device)
